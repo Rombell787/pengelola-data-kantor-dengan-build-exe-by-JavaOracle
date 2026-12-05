@@ -1,0 +1,3 @@
+Main-Class: Login
+Class-Path: lib/mysql-connector-j-9.5.0.jar
+Class-Path: lib/jbcrypt-0.4.jar

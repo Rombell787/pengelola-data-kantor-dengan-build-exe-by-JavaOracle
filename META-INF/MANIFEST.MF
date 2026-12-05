@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Created-By: 21.0.8 (Eclipse Adoptium)
+Main-Class: Login
+Class-Path: lib/mysql-connector-j-9.5.0.jar
+
